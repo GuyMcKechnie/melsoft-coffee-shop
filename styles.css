@@ -1,0 +1,95 @@
+/* --- Basic Setup & Variables --- */
+:root {
+    --bg-color: #f4f1eb;
+    --card-bg-color: #ffffff;
+    --text-color: #4a4a4a;
+    --heading-color: #2c2a2a;
+    --accent-color: #8a6a57;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* --- Typography --- */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--heading-color);
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: var(--accent-color);
+}
+
+/* --- Layout --- */
+.main-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--card-bg-color);
+    margin-bottom: 40px;
+}
+
+.menu-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.category {
+    margin-bottom: 50px;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* --- Menu Item Styling --- */
+.menu-item {
+    background-color: var(--card-bg-color);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 8px var(--shadow-color);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.menu-item .description {
+    margin-bottom: 15px;
+}
+
+.menu-item .price {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--heading-color);
+    text-align: right;
+}
